@@ -3,3 +3,4 @@ vless://ee0cfdb9-0f73-4611-aba1-215982d626d9@newsweden.zanjiram.ir:2087?security
 vless://dda0abae-33a8-4f19-83fc-3d821c233046@tkardotkey.mynepenthe.ir:38685?security=&encryption=mlkem768x25519plus.native.0rtt.TsowYwYFApIwH3sdJ-V5VW66C6n--0SqAfWDFcTk4X0&headerType=&type=tcp#%F0%9F%87%B9%F0%9F%87%B7Turkey
 vless://50414e45-4c5f-5a45-5553-d183eb4c2656@2bzzwje3ug0s.ooz6r6emu7us.workers.dev:443?path=%2Fstream%2FPANEL_ZEUS%2Fd183eb4c2656&security=tls&encryption=none&insecure=0&host=2bzzwje3ug0s.ooz6r6emu7us.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=2bzzwje3ug0s.ooz6r6emu7us.workers.dev#us
 vless://e1af1777-9cc3-4a72-8866-b1f7e5e39431@46.38.148.7:50081?security=&encryption=mlkem768x25519plus.native.0rtt.R7R7xIJak6fws9yO4cMJlcwHsnGw9j_coETwouY1Hns&headerType=none&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20Turkey3
+aether://162.159.198.2:1701?protocol=masque&scan=balanced&ip=v4&transport=h3&sni=Chess.com&fingerprint=semi-python&opener=stun#warp
