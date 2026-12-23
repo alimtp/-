@@ -1,6 +1,7 @@
-vless://3819bbe2-5f49-48b4-87dc-a5c3819fb9e5@tkshima.mynepenthe.ir:34946?security=&encryption=mlkem768x25519plus.native.0rtt.3HZorCe5P2dlpWQfAK2PRtrGLsj7hN_GtHHidjxA9hU&headerType=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7France
-vless://8791861f-9bdb-46e7-a2dd-49f149bfbe6c@46.38.148.7:50061?security=&encryption=mlkem768x25519plus.native.0rtt.dVGzNJtm4CtLGPtsXDkLfIGWulLspT39c_Yahu2YJms&headerType=none&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%201
+aether://162.159.199.2:1701?protocol=masque&scan=balanced&ip=v4&transport=h3&fingerprint=semi-python&opener=stun#WARP
 vless://3b3402f4-b985-4c36-9209-7fac266307c8@46.38.148.7:50071?security=&encryption=mlkem768x25519plus.native.0rtt.BLD_jOE0R-japQCV8iE9u3AkGm4mr8u_aiejJLXR-UY&headerType=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7France1
 vless://ee0cfdb9-0f73-4611-aba1-215982d626d9@newsweden.zanjiram.ir:2087?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=newsweden.zanjiram.ir#%F0%9F%87%B8%F0%9F%87%AA%20Sweden
+vless://8791861f-9bdb-46e7-a2dd-49f149bfbe6c@46.38.148.7:50061?security=&encryption=mlkem768x25519plus.native.0rtt.dVGzNJtm4CtLGPtsXDkLfIGWulLspT39c_Yahu2YJms&headerType=none&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%201
+vless://ee0cfdb9-0f73-4611-aba1-215982d626d9@newsweden.zanjiram.ir:2087?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=newsweden.zanjiram.ir#%F0%9F%87%B8%F0%9F%87%AA%20Sweden
+vless://3819bbe2-5f49-48b4-87dc-a5c3819fb9e5@tkshima.mynepenthe.ir:34946?security=&encryption=mlkem768x25519plus.native.0rtt.3HZorCe5P2dlpWQfAK2PRtrGLsj7hN_GtHHidjxA9hU&headerType=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7France
 vless://50414e45-4c5f-5a45-5553-d183eb4c2656@2bzzwje3ug0s.ooz6r6emu7us.workers.dev:443?path=%2Fstream%2FPANEL_ZEUS%2Fd183eb4c2656&security=tls&encryption=none&insecure=0&host=2bzzwje3ug0s.ooz6r6emu7us.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=2bzzwje3ug0s.ooz6r6emu7us.workers.dev#us
-aether://162.159.198.2:1701?protocol=masque&scan=balanced&ip=v4&transport=h3&sni=Chess.com&fingerprint=semi-python&opener=stun#warp
